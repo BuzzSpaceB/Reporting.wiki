@@ -1,6 +1,8 @@
 # GetThreadAppraisal
 
-## Complete
+## Incomplete
+
+Debugging Callback Function.
 
 ### function(setOfPosts, setOfMembers, setOfAppraisals, actionKeyword, callback)
 
